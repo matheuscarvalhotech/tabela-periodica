@@ -1,3 +1,13 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=F59E0B&height=140&section=header&text=Tabela%20Peri%C3%B3dica&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Projeto%20Conclu%C3%ADdo%20%E2%9C%85&descAlignY=60&descSize=20&descColor=ffffff" width="100%"/>
+
+<br/>
+
+</div>
+
+---
+
 # 🧪 Tabela Periódica Interativa
 
 > Tabela periódica interativa desenvolvida como projeto acadêmico de front-end, com foco em estruturação de layouts, CSS Grid e interatividade com JavaScript.
